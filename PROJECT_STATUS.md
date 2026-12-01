@@ -4,7 +4,11 @@
 
 Build a public Pi extension for stable, direct Teamwork.com PM operations. The extension loads Teamwork's official OpenAPI specification at runtime and exposes all documented operations through `teamwork_docs` and `teamwork_api`, matching the Pi ClickUp extension pattern.
 
-**Phase:** released, hotfixed. `production` (commit `50f2f8e`) has the full implementation plus a fix for a real production stall (see below). Registered in `~/.pi/agent/settings.json` as `../../Develop/PiCode/pi-teamwork`. See `Ops/HND-PICODE-PiTeamwork-0001.md` for the full review trail.
+**Phase:** retired 2026-12-01. Released and hotfixed previously — `production` (commit `50f2f8e`) has the full implementation plus a fix for a real production stall (see below), and that state is unchanged.
+
+Retired because Teamwork is no longer used by any engagement. The package is no longer registered in `~/.pi/agent/settings.json`, its `TEAMWORK_*` credentials are no longer exported, and it does not load in any Pi session. The repository stays public as a reference implementation — it is the origin of the sequential-execution fix now used by `pi-clickup` — but no further development is planned.
+
+Reinstating it is not a supported path: the tracker options across agent systems are now ClickUp or none. See `Ops/HND-PICODE-PiTeamwork-0001.md` for the original review trail.
 
 ## Source of truth
 
